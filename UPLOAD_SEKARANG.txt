@@ -1,0 +1,129 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║   🚀 UPLOAD KE GITHUB SEKARANG - COPY PASTE COMMANDS                 ║
+║                                                                       ║
+║   Ikuti langkah ini satu per satu                                    ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+📋 PERSIAPAN:
+
+✅ Git sudah terinstall
+✅ Akun GitHub sudah ada
+✅ File .gitignore sudah dibuat
+✅ File .env.example sudah dibuat
+✅ README.md sudah diupdate
+✅ Dokumentasi sudah dipindah ke folder docs/
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 LANGKAH 1: BUKA TERMINAL
+
+Buka Command Prompt atau PowerShell di folder aplikasi:
+cd "C:\Users\user\Downloads\apk prediksi cuaca"
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 LANGKAH 2: INISIALISASI GIT
+
+Copy paste perintah ini satu per satu:
+
+git init
+
+git config --global user.name "Nama Anda"
+git config --global user.email "email@anda.com"
+
+(Ganti "Nama Anda" dan "email@anda.com" dengan data Anda)
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 LANGKAH 3: BUAT REPOSITORY DI GITHUB
+
+1. Buka https://github.com di browser
+2. Login ke akun GitHub Anda
+3. Klik tombol "New" (hijau) atau "+" di pojok kanan atas
+4. Pilih "New repository"
+5. Isi:
+   - Repository name: aplikasi-prediksi-cuaca
+   - Description: Aplikasi Prediksi Cuaca Indonesia dengan GIS dan Forecast Multi-Hari
+   - Public (atau Private sesuai keinginan)
+   - JANGAN centang "Add a README file"
+   - JANGAN centang "Add .gitignore"
+6. Klik "Create repository"
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 LANGKAH 4: TAMBAHKAN FILE DAN COMMIT
+
+Copy paste perintah ini:
+
+git add .
+
+git commit -m "Initial commit: Aplikasi Prediksi Cuaca dengan GIS dan Forecast Multi-Hari"
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 LANGKAH 5: CONNECT KE GITHUB
+
+Setelah membuat repository di GitHub, copy URL repository Anda.
+Contoh: https://github.com/USERNAME/aplikasi-prediksi-cuaca.git
+
+Ganti USERNAME dengan username GitHub Anda, lalu jalankan:
+
+git remote add origin https://github.com/USERNAME/aplikasi-prediksi-cuaca.git
+
+git branch -M main
+
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 LANGKAH 6: VERIFIKASI
+
+1. Refresh halaman GitHub repository
+2. Pastikan semua file sudah terupload
+3. Cek README.md tampil dengan baik
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ SELESAI!
+
+Repository Anda sekarang sudah online di GitHub!
+
+Link repository: https://github.com/USERNAME/aplikasi-prediksi-cuaca
+
+═══════════════════════════════════════════════════════════════════════
+
+🔄 UPDATE SELANJUTNYA (jika ada perubahan):
+
+git add .
+git commit -m "Update: Deskripsi perubahan"
+git push
+
+═══════════════════════════════════════════════════════════════════════
+
+📞 JIKA ADA ERROR:
+
+ERROR: "remote origin already exists"
+git remote remove origin
+git remote add origin https://github.com/USERNAME/aplikasi-prediksi-cuaca.git
+
+ERROR: "Permission denied"
+- Pastikan username/password GitHub benar
+- Atau buat Personal Access Token di GitHub Settings
+
+ERROR: "Repository not found"
+- Pastikan URL repository benar
+- Pastikan repository sudah dibuat di GitHub
+
+═══════════════════════════════════════════════════════════════════════
+
+🎊 SELAMAT!
+
+Aplikasi prediksi cuaca Anda sekarang tersimpan aman di GitHub dan bisa:
+✓ Diakses dari mana saja
+✓ Dikembangkan bersama tim
+✓ Menjadi portfolio yang bagus
+✓ Di-clone oleh orang lain
+
+Share link repository Anda ke teman-teman! 🌤️📱

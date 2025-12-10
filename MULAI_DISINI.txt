@@ -1,0 +1,68 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║   🌤️  APLIKASI PREDIKSI CUACA LOKAL                          ║
+║                                                               ║
+║   ✅ TIDAK PERLU API KEY!                                     ║
+║   ✅ TIDAK PERLU REGISTRASI!                                  ║
+║   ✅ LANGSUNG BISA DIGUNAKAN!                                 ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📋 CARA MENJALANKAN (3 LANGKAH MUDAH):
+
+1️⃣  JALANKAN SERVER
+   Buka terminal/PowerShell di folder ini, lalu ketik:
+   
+   powershell -ExecutionPolicy Bypass -Command "npm start"
+   
+   Tunggu sampai muncul:
+   🚀 Server running on http://localhost:3000
+   ✅ Database initialized successfully (SQLite)
+
+2️⃣  BUKA BROWSER
+   Ketik di address bar:
+   
+   http://localhost:3000
+
+3️⃣  GUNAKAN APLIKASI
+   - Langsung masukkan nama kota di halaman utama
+   - Atau klik tombol kota populer (Jakarta, Bandung, dll)
+   - Lihat hasil prediksi cuaca lengkap dengan grafik!
+
+═══════════════════════════════════════════════════════════════
+
+🎯 CONTOH KOTA YANG BISA DICOBA:
+
+✓ Jakarta
+✓ Bandung
+✓ Surabaya
+✓ Semarang
+✓ Yogyakarta
+✓ Jepara
+✓ Bali
+✓ Medan
+✓ Makassar
+✓ Malang
+
+═══════════════════════════════════════════════════════════════
+
+❓ TROUBLESHOOTING:
+
+Masalah: "Kota tidak ditemukan"
+Solusi: Pastikan ejaan nama kota benar
+
+Masalah: "Cannot connect"
+Solusi: Pastikan server sudah dijalankan (langkah 1)
+
+Masalah: "npm: File cannot be loaded"
+Solusi: Gunakan perintah dengan "powershell -ExecutionPolicy Bypass"
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOKUMENTASI LENGKAP:
+- Baca file: CARA_MENJALANKAN.md
+- Baca file: README.md
+
+═══════════════════════════════════════════════════════════════
+
+🎉 SELAMAT MENGGUNAKAN APLIKASI PREDIKSI CUACA! 🌤️

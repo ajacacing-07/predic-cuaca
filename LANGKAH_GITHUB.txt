@@ -1,0 +1,208 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║   📚 PANDUAN UPLOAD KE GITHUB - STEP BY STEP                         ║
+║                                                                       ║
+║   Aplikasi Prediksi Cuaca + GIS + Forecast Multi-Hari               ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+🎯 LANGKAH-LANGKAH UPLOAD KE GITHUB:
+
+═══════════════════════════════════════════════════════════════════════
+
+📋 STEP 1: PERSIAPAN GIT
+
+1. Buka Terminal/Command Prompt di folder aplikasi:
+   cd "C:\Users\user\Downloads\apk prediksi cuaca"
+
+2. Inisialisasi Git Repository:
+   git init
+
+3. Konfigurasi Git (jika belum pernah):
+   git config --global user.name "Nama Anda"
+   git config --global user.email "email@anda.com"
+
+═══════════════════════════════════════════════════════════════════════
+
+🌐 STEP 2: BUAT REPOSITORY DI GITHUB
+
+1. Buka GitHub.com di browser
+2. Login ke akun GitHub Anda
+3. Klik tombol "New" atau "+" di pojok kanan atas
+4. Pilih "New repository"
+5. Isi form:
+   - Repository name: aplikasi-prediksi-cuaca
+   - Description: Aplikasi Prediksi Cuaca Indonesia dengan GIS dan Forecast Multi-Hari
+   - Public/Private: Pilih sesuai keinginan
+   - JANGAN centang "Add a README file" (kita sudah punya)
+   - JANGAN centang "Add .gitignore" (kita sudah punya)
+6. Klik "Create repository"
+
+═══════════════════════════════════════════════════════════════════════
+
+📁 STEP 3: TAMBAHKAN FILE KE GIT
+
+1. Tambahkan semua file:
+   git add .
+
+2. Commit pertama:
+   git commit -m "Initial commit: Aplikasi Prediksi Cuaca dengan GIS dan Forecast Multi-Hari"
+
+═══════════════════════════════════════════════════════════════════════
+
+🔗 STEP 4: CONNECT KE GITHUB REPOSITORY
+
+1. Tambahkan remote origin (ganti USERNAME dengan username GitHub Anda):
+   git remote add origin https://github.com/USERNAME/aplikasi-prediksi-cuaca.git
+
+2. Set branch utama:
+   git branch -M main
+
+3. Push ke GitHub:
+   git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ STEP 5: VERIFIKASI UPLOAD
+
+1. Refresh halaman GitHub repository
+2. Pastikan semua file sudah terupload
+3. Cek README.md tampil dengan baik
+
+═══════════════════════════════════════════════════════════════════════
+
+🔧 PERINTAH GIT YANG BERGUNA:
+
+UPDATE REPOSITORY (setelah ada perubahan):
+git add .
+git commit -m "Update: Deskripsi perubahan"
+git push
+
+CEK STATUS:
+git status                  # Lihat status file
+git log --oneline          # Lihat history commit
+git remote -v              # Lihat remote repository
+
+CLONE REPOSITORY (download dari GitHub):
+git clone https://github.com/USERNAME/aplikasi-prediksi-cuaca.git
+
+═══════════════════════════════════════════════════════════════════════
+
+📝 FILE YANG TIDAK AKAN DIUPLOAD (.gitignore):
+
+✓ node_modules/            # Dependencies (install dengan npm install)
+✓ *.db                     # Database file (dibuat otomatis)
+✓ .env                     # Environment variables (rahasia)
+✓ logs/                    # File log
+
+FILE YANG AKAN DIUPLOAD:
+✓ Semua file source code (HTML, CSS, JS)
+✓ package.json             # Daftar dependencies
+✓ README.md                # Dokumentasi
+✓ .env.example             # Contoh environment variables
+✓ .gitignore               # Daftar file yang diabaikan
+
+═══════════════════════════════════════════════════════════════════════
+
+🚀 SETELAH CLONE DARI GITHUB:
+
+1. Install dependencies:
+   npm install
+
+2. Copy environment file:
+   copy backend\.env.example backend\.env
+
+3. Jalankan aplikasi:
+   npm start
+
+4. Buka browser:
+   http://localhost:3000
+
+═══════════════════════════════════════════════════════════════════════
+
+🌟 KEUNTUNGAN UPLOAD KE GITHUB:
+
+✓ Backup Aman - Code tersimpan di cloud
+✓ Version Control - Track semua perubahan
+✓ Kolaborasi - Bisa dikerjakan tim
+✓ Portfolio - Showcase project Anda
+✓ Open Source - Berbagi dengan komunitas
+✓ CI/CD - Otomasi deployment
+✓ Issue Tracking - Manage bug dan feature request
+
+═══════════════════════════════════════════════════════════════════════
+
+🚨 HAL YANG HARUS DIHINDARI:
+
+❌ JANGAN upload file .env (berisi data sensitif)
+❌ JANGAN upload node_modules (file besar, tidak perlu)
+❌ JANGAN upload database file (data lokal)
+❌ JANGAN upload log files (tidak penting)
+❌ JANGAN commit password atau API key
+
+═══════════════════════════════════════════════════════════════════════
+
+📞 TROUBLESHOOTING:
+
+ERROR: "remote origin already exists"
+git remote remove origin
+git remote add origin https://github.com/USERNAME/repo-name.git
+
+ERROR: "Permission denied"
+- Pastikan username/password GitHub benar
+- Atau gunakan Personal Access Token
+
+ERROR: "Repository not found"
+- Pastikan URL repository benar
+- Pastikan repository sudah dibuat di GitHub
+
+FILE TIDAK TERUPLOAD:
+- Cek .gitignore, mungkin file diabaikan
+- Gunakan "git status" untuk cek status file
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 CONTOH PERINTAH LENGKAP:
+
+# 1. Inisialisasi
+git init
+git config --global user.name "John Doe"
+git config --global user.email "john@example.com"
+
+# 2. Tambah file dan commit
+git add .
+git commit -m "Initial commit: Aplikasi Prediksi Cuaca"
+
+# 3. Connect ke GitHub (ganti USERNAME)
+git remote add origin https://github.com/USERNAME/aplikasi-prediksi-cuaca.git
+git branch -M main
+git push -u origin main
+
+# 4. Update selanjutnya
+git add .
+git commit -m "Update: Tambah fitur baru"
+git push
+
+═══════════════════════════════════════════════════════════════════════
+
+📋 CHECKLIST SEBELUM UPLOAD:
+
+✅ Git sudah terinstall
+✅ Akun GitHub sudah ada
+✅ File .gitignore sudah dibuat
+✅ File .env.example sudah dibuat
+✅ README.md sudah lengkap
+✅ Aplikasi sudah ditest dan berjalan
+✅ Tidak ada file sensitif (password, API key)
+
+═══════════════════════════════════════════════════════════════════════
+
+🎊 SELAMAT!
+
+Setelah mengikuti panduan ini, aplikasi prediksi cuaca Anda akan:
+✓ Tersimpan aman di GitHub
+✓ Bisa diakses dari mana saja
+✓ Bisa dikembangkan bersama tim
+✓ Menjadi portfolio yang bagus
+
+Baca file PANDUAN_GITHUB.md untuk detail lengkap! 📚🌤️
